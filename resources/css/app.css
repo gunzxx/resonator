@@ -1,0 +1,17 @@
+.brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #ecf0f1;
+    transition: all 0.3s ease-in-out;
+}
+
+.brand:hover {
+    color: #fffbfb; /* warna emas saat hover */
+    transform: translateX(-50%) scale(1.1); /* sedikit membesar */
+    cursor: pointer;
+}
+
